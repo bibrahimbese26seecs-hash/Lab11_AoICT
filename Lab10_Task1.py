@@ -1,4 +1,5 @@
-number_of_files = int(input("Enter the total number of files: "))
+print("Hello world")
+number_of_files = int(input("Enter the total number of files: "))                       # User input to enter total number of files
 average_size_mb = int(input("Enter the average size of a file in mega bytes: "))
 total_mb = int(number_of_files * average_size_mb)
 total_gb = float(total_mb / 1024)
